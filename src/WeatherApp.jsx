@@ -17,7 +17,7 @@ export default function WeatherApp(){
 
             <div>
             <SearchBox getInfo = {storeSearchboxInfo} />
-            <InfoBox />
+            <InfoBox weather = {weatherInfo} />
         </div>
         </div>
     )

@@ -3,7 +3,7 @@ import CardContent from "@mui/material/CardContent";
 import CardMedia from "@mui/material/CardMedia";
 import Typography from "@mui/material/Typography";
 
-export default function InfoBox() {
+export default function InfoBox({ weather }) {
   return (
     <div>
       <Card sx={{ maxWidth: 345 }}>
@@ -14,7 +14,7 @@ export default function InfoBox() {
         />
         <CardContent>
           <Typography gutterBottom variant="h5" component="div">
-            City
+            {weather.city}
           </Typography>
           <Typography
             variant="body2"
@@ -22,16 +22,16 @@ export default function InfoBox() {
             component={"span"}
           >
             <div>
-              <p>Temparature = &deg; C</p>
-              <p>Humidity = info.humidity</p>
-              <p>Min-Temp =info.temp_min </p>
-              <p>Max-Temp=info.temp_max </p>
+              <p>Temparature = {weather.temp} &deg; C</p>
+              <p>Humidity = {weather.humidity}</p>
+              <p>Min-Temp ={weather.temp_min} </p>
+              <p>Max-Temp ={weather.temp_max} </p>
               <p>
-                The Weather can be described as{" "}
+                The Weather can be described as{}
                 <b>
-                  <i>info.weather</i>
-                </b>{" "}
-                and feels like info.feels_like &deg; C{" "}
+                  <i>{weather.weather}</i>
+                </b>
+                and feels like {weather.feels_like} &deg; C
               </p>
             </div>
           </Typography>
