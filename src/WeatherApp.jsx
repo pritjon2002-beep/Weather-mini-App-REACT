@@ -1,11 +1,24 @@
+import { useState } from "react";
 import InfoBox from "./InfoBox";
 import SearchBox from "./SearchBox";
 
 export default function WeatherApp(){
+    
+    const[weatherInfo, setWeatherInfo] = useState("");
+
+    let storeSearchboxInfo = (searchboxInfo)=>{
+        setWeatherInfo(searchboxInfo);
+    }
+    
     return(
         <div>
-            <SearchBox />
+
+
+
+            <div>
+            <SearchBox getInfo = {storeSearchboxInfo} />
             <InfoBox />
+        </div>
         </div>
     )
 }

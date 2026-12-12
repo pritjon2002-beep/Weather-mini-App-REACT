@@ -1,7 +1,7 @@
 import { Button, TextField } from "@mui/material";
 import { useState } from "react";
 
-export default function SearchBox() {
+export default function SearchBox({getInfo}) {
   const [city, setCity] = useState("");
   const API_URL = "https://api.openweathermap.org/data/2.5/weather";
   const API_KEY = "1c7f02ddc1e9c17dc2af85fb76bf8bff";
@@ -31,11 +31,12 @@ export default function SearchBox() {
     setCity(event.target.value);
   };
 
-  let handleSubmit = (event) => {
+  let handleSubmit = async(event) => {
     event.preventDefault();
     console.log(city);
     setCity("");
-    weatherInfo(city);
+    let cityWeatherInfo = await weatherInfo(city);
+    getInfo(cityWeatherInfo);
   };
 
   return (
