@@ -1,36 +1,42 @@
-import Card from '@mui/material/Card';
-import CardActions from '@mui/material/CardActions';
-import CardContent from '@mui/material/CardContent';
-import CardMedia from '@mui/material/CardMedia';
-import Button from '@mui/material/Button';
-import Typography from '@mui/material/Typography';
+import Card from "@mui/material/Card";
+import CardContent from "@mui/material/CardContent";
+import CardMedia from "@mui/material/CardMedia";
+import Typography from "@mui/material/Typography";
 
-export default function InfoBox(){
-    return(
-        <div>
-            <br /><br />
-             <Card sx={{ maxWidth: 345 }}>
-      <CardMedia
-        sx={{ height: 140 }}
-        image="https://images.unsplash.com/photo-1464660439080-b79116909ce7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-        title="green iguana"
-      />
-      <CardContent>
-        <Typography gutterBottom variant="h5" component="div">
-          City
-        </Typography>
-        <Typography variant="body2" sx={{ color: 'text.secondary' }} component={"span"}>
-           <div>
-            <p>Temparature = &deg; C</p>
-            <p>Humidity = info.humidity</p>
-            <p>Min-Temp =info.temp_min </p>
-            <p>Max-Temp=info.temp_max </p>
-            <p>The Weather can be described as <b><i>info.weather</i></b> and feels like info.feels_like &deg; C </p>
-           
-         </div>
-        </Typography>
-      </CardContent>
-    </Card>
-        </div>
-    )
+export default function InfoBox() {
+  return (
+    <div>
+      <Card sx={{ maxWidth: 345 }}>
+        <CardMedia
+          sx={{ height: 140 }}
+          image="https://images.unsplash.com/photo-1464660439080-b79116909ce7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+          title="green iguana"
+        />
+        <CardContent>
+          <Typography gutterBottom variant="h5" component="div">
+            City
+          </Typography>
+          <Typography
+            variant="body2"
+            sx={{ color: "text.secondary" }}
+            component={"span"}
+          >
+            <div>
+              <p>Temparature = &deg; C</p>
+              <p>Humidity = info.humidity</p>
+              <p>Min-Temp =info.temp_min </p>
+              <p>Max-Temp=info.temp_max </p>
+              <p>
+                The Weather can be described as{" "}
+                <b>
+                  <i>info.weather</i>
+                </b>{" "}
+                and feels like info.feels_like &deg; C{" "}
+              </p>
+            </div>
+          </Typography>
+        </CardContent>
+      </Card>
+    </div>
+  );
 }
