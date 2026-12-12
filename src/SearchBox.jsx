@@ -5,8 +5,9 @@ export default function SearchBox() {
     <div>
       <h1>SearchBox</h1>
       <form action="">
-        <TextField id="standard-basic" label="City Name" variant="standard" />
-        <Button variant="outlined">Search</Button>
+        <TextField id="standard-basic" label="City Name" variant="outlined" size="medium" />
+        <br /><br />
+        <Button variant="outlined" size="large">Search</Button>
       </form>
     </div>
   );
