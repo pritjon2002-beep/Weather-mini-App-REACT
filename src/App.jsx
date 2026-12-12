@@ -1,7 +1,9 @@
+import WeatherApp from "./WeatherApp"
+
 function App() {
 
   return (
-    <h1>React mini project</h1>
+    <WeatherApp />
   )
 }
 
