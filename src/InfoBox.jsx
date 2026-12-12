@@ -27,10 +27,10 @@ export default function InfoBox({ weather }) {
               <p>Min-Temp ={weather.temp_min} </p>
               <p>Max-Temp ={weather.temp_max} </p>
               <p>
-                The Weather can be described as{}
-                <b>
-                  <i>{weather.weather}</i>
-                </b>
+                The Weather can be described as &nbsp;
+                <b >
+                  <i style={{fontSize: "medium"}}>{weather.weather}</i>
+                </b> &nbsp;
                 and feels like {weather.feels_like} &deg; C
               </p>
             </div>
