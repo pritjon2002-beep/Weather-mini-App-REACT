@@ -3,7 +3,15 @@ import { useState } from "react";
 
 export default function SearchBox() {
   const [city, setCity] = useState("");
+  const API_URL = "https://api.openweathermap.org/data/2.5/weather"
+ const API_KEY = "1c7f02ddc1e9c17dc2af85fb76bf8bff"
 
+ let weatherInfo = async(searchCity)=>{
+  let response = await fetch(`${API_URL}?q=${searchCity}&appid=${API_KEY}&units=metric`);
+  let jsonResponse = await response.json();
+  console.log(jsonResponse);
+  
+ }
   let handleChange = (event) => {
     setCity(event.target.value);
   };
@@ -11,8 +19,8 @@ export default function SearchBox() {
   let handleSubmit = (event) => {
     event.preventDefault();
     console.log(city);
-
     setCity("");
+    weatherInfo(city);
   };
 
   return (
